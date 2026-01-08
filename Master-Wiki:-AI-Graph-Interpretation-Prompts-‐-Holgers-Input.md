@@ -189,8 +189,6 @@ The RealRate causal graph combines:
 
 Together, these elements allow fast, rigorous, and explainable interpretation of company financial strength—making the ECR fully traceable back to its accounting drivers within minutes.
 
-# Casual Graph
-
 ----
 
 # Feature Distribution
