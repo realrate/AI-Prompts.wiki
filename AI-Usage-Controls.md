@@ -10,6 +10,7 @@ Used by the customers via the website chatbot and by the team directly.
 https://platform.openai.com/settings/organization/usage
 
 ## Limits
+
 Tier-based  
 | Concept         | Role / Purpose         | Time Scope | Enforcement Type |
 |-----------------|------------------------|------------|------------------|
@@ -24,7 +25,19 @@ https://platform.openai.com/settings/organization/limits
 Used by the team to run GitHub Actions workflows and GitHub Copilot.
 
 ## Usage
-By SKUs (Stock Keeping Units = billable product).  
+
+### Overview
+
+| Billing Term | Meaning                                      |
+|--------------|----------------------------------------------|
+| Gross        | Metered usage (before inclusions or credits) |
+| Included     | Included usage (covered by plan or quota)    |
+| Net          | Billed amount (after inclusions and credits) |
+
+https://github.com/organizations/realrate/settings/billing
+
+### By SKUs (Stock Keeping Units = billable product)
+
 | SKU / Product             | Cost Type        | Cost Characteristics                         |
 |---------------------------|------------------|----------------------------------------------|
 | Copilot Business          | Fixed            | Monthly seat-based cost, allocated over time |
