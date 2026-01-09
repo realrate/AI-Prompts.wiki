@@ -23,4 +23,8 @@ https://platform.openai.com/settings/organization/limits
 
 Used by the team to run GitHub Actions workflows and for GitHub Copilot.
 
+## Usage
 https://github.com/organizations/realrate/settings/billing/usage
+
+## Budgets
+https://github.com/organizations/realrate/settings/billing/budgets
