@@ -52,7 +52,7 @@ https://github.com/organizations/realrate/settings/billing/usage?group=2
 
 Billed requests exceeding the premium requests usage included with Copilot licenses.
 
-https://github.com/organizations/realrate/settings/billing/premium_requests_usage?group=1
+https://github.com/organizations/realrate/settings/billing/premium_requests_usage?group=1&chart_selection=1
 
 ## Budgets
 https://github.com/organizations/realrate/settings/billing/budgets
