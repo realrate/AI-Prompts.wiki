@@ -10,6 +10,11 @@ Used by the customers via the website chatbot and by the team directly.
 https://platform.openai.com/settings/organization/usage
 
 ## Limits
-Usage limit = financial safety brake  
-Rate limits = technical safety rails  
+Tier-based  
+| Concept         | Role / Purpose         | Time Scope | Enforcement Type |
+|-----------------|------------------------|------------|------------------|
+| Monthly budget  | Budget planning        | Monthly    | Soft control     |
+| Usage limit     | Financial safety brake | Monthly    | Hard stop        |
+| Rate limits     | Technical safety rails | Tokens or requests per minute / day <br> TPM, RPM, RPD | Hard stop |
+
 https://platform.openai.com/settings/organization/limits
