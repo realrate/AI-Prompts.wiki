@@ -25,8 +25,12 @@ Used by the team to run GitHub Actions workflows and GitHub Copilot.
 
 ## Usage
 By SKUs (Stock Keeping Units = billable product).  
-Copilot Business = fixed, predictable cost  
-Premium / Agent requests = variable, usage-driven cost  
+| SKU / Product             | Cost Type        | Cost Characteristics                         |
+|---------------------------|------------------|----------------------------------------------|
+| Copilot Business          | Fixed            | Monthly seat-based cost, allocated over time |
+| Copilot Premium Requests  | Variable         | Additional usage-driven, billed per request  |
+| GitHub Actions            | Variable         | Usage-driven (compute minutes, storage)      |
+
 https://github.com/organizations/realrate/settings/billing/usage?group=2
 
 ## Budgets
