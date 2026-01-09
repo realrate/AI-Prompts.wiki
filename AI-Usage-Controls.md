@@ -24,7 +24,10 @@ https://platform.openai.com/settings/organization/limits
 Used by the team to run GitHub Actions workflows and GitHub Copilot.
 
 ## Usage
-https://github.com/organizations/realrate/settings/billing/usage
+By SKUs (Stock Keeping Units = billable product).  
+Copilot Business = fixed, predictable cost  
+Premium / Agent requests = variable, usage-driven cost  
+https://github.com/organizations/realrate/settings/billing/usage?group=2
 
 ## Budgets
 https://github.com/organizations/realrate/settings/billing/budgets
