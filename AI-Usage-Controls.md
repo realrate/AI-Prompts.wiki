@@ -36,7 +36,9 @@ Used by the team to run GitHub Actions workflows and GitHub Copilot.
 
 https://github.com/organizations/realrate/settings/billing
 
-### By SKUs (Stock Keeping Units = billable product)
+### By SKUs
+
+Stock Keeping Units = billable products
 
 | SKU / Product             | Cost Type        | Cost Characteristics                         |
 |---------------------------|------------------|----------------------------------------------|
@@ -45,6 +47,12 @@ https://github.com/organizations/realrate/settings/billing
 | GitHub Actions            | Variable         | Usage-driven (compute minutes, storage)      |
 
 https://github.com/organizations/realrate/settings/billing/usage?group=2
+
+### Premium Requests
+
+Billed requests exceeding the premium requests usage included with Copilot licenses.
+
+https://github.com/organizations/realrate/settings/billing/premium_requests_usage?group=1
 
 ## Budgets
 https://github.com/organizations/realrate/settings/billing/budgets
