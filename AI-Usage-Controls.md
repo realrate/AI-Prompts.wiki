@@ -18,3 +18,9 @@ Tier-based
 | Rate limits     | Technical safety rails | Tokens or requests per minute / day <br> TPM, RPM, RPD | Hard stop |
 
 https://platform.openai.com/settings/organization/limits
+
+# GitHub
+
+Used by the team to run GitHub Actions workflows and for GitHub Copilot.
+
+https://github.com/organizations/realrate/settings/billing/usage
