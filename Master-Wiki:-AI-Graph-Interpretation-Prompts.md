@@ -26,6 +26,53 @@ A fitted regression line summarizes the average relationship between forecasts a
 
 A theoretical or ideal reference line represents perfect calibration, where forecasted and observed values would coincide. Deviations from this line indicate model bias at the company level: points above suggest market values exceed model forecasts (underestimation), while points below suggest the model overestimates market valuations. The dispersion of points around the regression line and the presence of outliers highlight heterogeneity across firms and indicate where industry-wide valuation dynamics are not fully captured by the model.
 
+## Graph-Specific Explanation:
+Chart type: Industry-specific regression scatter plot with:
+
+Company-level points (each dot = one firm; many points are labeled with company names, often shortened/truncated).
+
+A fitted regression trend line (blue).
+
+A shaded uncertainty band around the regression (light blue; typical interpretation: confidence interval around the fitted relationship).
+
+A theoretical / ideal-fit reference line (orange), visually functioning as a “perfect agreement” benchmark.
+
+Title (industry + year + summary metric): "TITLE' This indicates:
+
+The industry segment: [INDUSTRY]
+
+The time slice: [YEAR]
+
+A rank-based correlation (likely Spearman-style) of [NUMBER], which is positive but moderate (agreement in ordering exists, but dispersion is meaningful).
+
+Axes (what is being compared):
+
+X-axis: “RealRate Economic Capital Ratio” Interpretable as the model-derived / forecast-based valuation proxy (the “forecast” side).
+
+Y-axis: “Observed Stock Market Value Ratio” Interpretable as the market-observed valuation / pricing outcome (the “observed” side).
+
+Distribution / notable structure visible in the plot:
+
+A dense cluster of firms appears at similar x-values (eg. roughly around ~1 on the axis), with overlapping labels, implying many companies share comparable forecast ratios but still exhibit variation in observed market ratios.
+
+There is at least one extreme outlier on the y-axis (eg. very large observed ratio, labeled near the top-left). This outlier stretches the y-scale and can visually compress the rest of the points, materially affecting interpretability and potentially the fit.
+
+Interpretation logic the graphic is designed to support:
+
+Positive association: Higher forecast ratio tends to align with higher observed ratio (eg. consistent with the positive rank correlation = 0.35).
+
+Model quality / explanatory power: Assessed by:
+
+How tightly points cluster around the regression line (scatter = error / unexplained variation).
+
+How close points and the regression line are to the theoretical (ideal) line (calibration; forecast ≈ observed).
+
+Over-/under-valuation signals (forecast vs observed framing):
+
+Points above the theoretical line: observed market value > forecast (model underestimates / market richer than model).
+
+Points below the theoretical line: observed market value < forecast (model overestimates / market cheaper than model).
+
 ## (AI Prompt across industries)
 
 ### Prompt 1 - 
