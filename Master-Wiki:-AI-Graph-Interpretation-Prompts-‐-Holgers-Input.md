@@ -193,8 +193,6 @@ Together, these elements allow fast, rigorous, and explainable interpretation of
 
 # Feature Distribution
 
-# RealRate Feature Distribution Plot — Interpretation Guide
-
 ## 1. Purpose of the Visualization
 The RealRate Feature Distribution Plot visualizes the **five most important industry variables** driving the **Economic Capital Ratio (ECR)** and shows how their effects are distributed across all companies within the same industry. In an AI context, this corresponds to a **feature-importance visualization enriched with full distributional information**, rather than a simple point-based ranking.
 
