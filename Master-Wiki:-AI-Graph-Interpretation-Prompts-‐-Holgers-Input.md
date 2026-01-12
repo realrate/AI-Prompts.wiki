@@ -283,6 +283,102 @@ It goes beyond classical bar-based importance charts by preserving **heterogenei
 
 # Regression Plot 
 
+
+Both measures are normalized by total assets to ensure **cross-company comparability**.
+
+---
+
+## Data Structure
+
+- Each plot covers **one industry** and **one accounting year**.
+- Each point in the scatter plot represents **one company** within that industry-year.
+- The plot is a **cross-sectional statistical scatterplot**, not a time series.
+- The point cloud is expected to be **oval-shaped and upward sloping** under a well-performing model.
+
+---
+
+## Reference and Regression Lines
+
+### Identity Line (Orange, 45° Line)
+
+- Represents a **perfect fit** between model valuation and observed market valuation.
+- If all points lay on this line, the RealRate model would **exactly replicate market prices**.
+
+### Regression Line (Blue Line)
+
+- Shows the **empirically observed relationship** between modeled ECR and market values.
+- An **upward slope** indicates a positive relationship between the model and reality.
+- A **downward slope** would imply that the model acts as an **anti-indicator**.
+
+---
+
+## Correlation Measure
+
+- The slope and strength of the relationship are summarized by the **rank correlation coefficient** shown in the plot.
+- Rank correlation measures the correlation between:
+- The ranks of companies sorted by modeled ECR
+- The ranks of companies sorted by observed market value ratios
+- This measure is **robust to outliers**, as it:
+- Assigns equal weight to each company
+- Ignores absolute value magnitudes
+- Focuses solely on relative ordering
+
+---
+
+## Uncertainty and Confidence Area
+
+- The blue regression line is surrounded by a **grey-blue shaded confidence band**.
+- This area represents **regression uncertainty** and statistical significance.
+- The width of the band varies:
+- **Narrower** where many companies are observed
+- **Wider** where fewer companies are available
+
+---
+
+## Point Encoding
+
+- Each company is represented by a **single node**.
+- **Node size** reflects company size (e.g., larger firms appear as larger nodes).
+
+---
+
+## Interpretation and Use Cases
+
+### Model Performance
+
+- The plot visually summarizes **how well the RealRate model explains market valuations** for a given industry and year.
+- Strong alignment between points, regression line, and identity line indicates good explanatory power.
+
+### Investment Signals (Model-Driven Perspective)
+
+- **Companies above the blue regression line**  
+- Market valuation exceeds model valuation  
+- If you trust the RealRate model: **potential sell signal**
+- Expect market prices to revert downward toward model value
+
+- **Companies below the blue regression line**  
+- Market valuation is below model valuation  
+- If you trust the RealRate model: **potential buy signal**
+- Expect market prices to adjust upward toward model value
+
+### Alternative Perspective (Market-Driven)
+
+- If you trust market prices more than the model:
+- Deviations may indicate areas where **model valuations could converge toward market levels** in the future
+
+---
+
+## Summary
+
+The RealRate regression plot provides a compact, statistically grounded view of:
+
+- Model explanatory power
+- Industry-wide valuation consistency
+- Relative over- and undervaluation signals
+- Robust, outlier-resistant correlation structure
+
+It serves both **analytical** and **investment-oriented** use cases at the industry level.
+
 ----
 
 # Feature Importance
