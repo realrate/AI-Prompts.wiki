@@ -543,6 +543,35 @@ The RealRate balance sheet plot allows a compact assessment of how a company’s
 
 # P&L (Income Statement)
 
+## Overview
+The **RealRate Profit and Loss Plot** visualizes the development of a company’s revenues and expenses over time. It provides a high-level summary of the company’s profit and loss (income) statement and highlights whether the business generates profits or incurs losses across accounting years.
+
+## Axes
+- **X-axis:** Observed accounting years  
+- **Y-axis:** Revenues and expenses, measured in US dollars
+
+## Lines and Areas
+- **Blue line:** Revenues over time  
+- **Red line:** Expenses over time  
+- **Shaded area between lines:**  
+  - **Green area:** Profit (revenues exceed expenses)  
+  - **Red area:** Loss (expenses exceed revenues)
+
+## Interpretation
+- The vertical distance between the revenue and expense lines represents the **annual profit or loss**.
+- When the blue line is consistently above the red line, the company operates profitably.
+- When the red line exceeds the blue line, the company incurs losses.
+- An expanding green shaded area indicates **increasing profitability**.
+- A shrinking green area or growing red area signals **deteriorating earnings performance**.
+
+## Analytical Insight
+- The plot helps assess whether revenues and expenses evolve favorably over time.
+- Positive divergence between revenues and expenses implies improving operational performance.
+- Sudden changes or gaps between the lines may indicate structural shifts, cost pressure, or revenue volatility.
+
+## Summary
+The profit and loss plot offers a concise, visual assessment of a company’s earnings dynamics, enabling quick evaluation of profitability trends and the sustainability of revenue relative to expenses.
+
 ----
 
 # Index
