@@ -452,39 +452,92 @@ The RealRate Feature Importance Graph is a tree-based, causal visualization that
 
 # Strength & Weakness Over Time
 
-The **RealRate Feature Importance Graph** highlights the most influential industry features (economic variables) driving financial health outcomes. The final target variable is the **Economic Capital Ratio (ECR)**, shown at the bottom of the graph.
+The **Strengths and Weaknesses plot** illustrates how a company’s most significant **positive** and **negative** drivers of financial strength evolve over time. This is a **company-specific** visualization derived from the RealRate model.
 
-## Structure and Semantics
-- The graph **shares the same structure as the causal graph**:
-  - **Nodes** represent economic variables derived from the balance sheet and profit & loss statement.
-  - **Edges** represent modeled economic relationships and point in the **direction of causality**.
-- The **tree structure** encodes the **model equations** of the RealRate economic model.
-- **Leaf nodes** correspond to base economic inputs; higher nodes represent derived relationships.
+## What the Plot Shows
 
-## Importance Encoding
-- **Node color** indicates importance:
-  - Dark colors: highest importance
-  - Lighter colors: moderate importance
-  - Gray: low or negligible importance
-- **Node labels** display normalized importance values:
-  - The most important node is set to **100 percentage points**.
-  - All other nodes are scaled relative to the maximum effect.
-  - Importance therefore ranges from **0 to 100** and is directly comparable.
-- **Edge width** additionally encodes importance:
-  - Thicker edges indicate stronger contribution to the final variable.
+- The plot displays **exactly two model variables**:
+  - **Greatest Strength** (upper line, green)
+  - **Greatest Weakness** (lower line, red)
+- These variables are the features with the **largest positive and negative impact** on the company’s financial strength, measured by the **Economic Capital Ratio (ECR)**.
 
-## Interpretation and Use
-- The graph enables **rapid identification of key causal drivers** of ECR at a glance.
-- **Complete importance paths** are visible:
-  - Sequences of dark nodes connected by prominent edges trace major drivers back to their origin.
-- The visualization combines **causality, magnitude of effect, and model structure** in a single view.
+## Axes and Measures
 
-## Summary
-The RealRate Feature Importance Graph is a tree-based, causal visualization that explains **which variables matter most and why**. By integrating normalized importance, directional causality, and economic model structure, it provides a clear, interpretable explanation of the drivers behind ECR—making the model’s behavior transparent and explainable.
+- **Y-axis (Effect / Impact):**  
+  - Measured in **percentage points**.
+  - Represents the **change in ECR** induced by a specific variable.
+  - Positive values indicate an increase in financial strength; negative values indicate a decrease.
+
+- **X-axis (Time):**  
+  - One observation per year.
+  - Includes all years for which the RealRate model and ranking have been computed for the company.
+
+## Interpretation of Lines
+
+- **Upper Green Line (Strength):**
+  - Represents the company’s strongest positive driver.
+  - Typically located in the **positive domain**.
+  - Higher values indicate a stronger positive contribution to ECR.
+
+- **Lower Red Line (Weakness):**
+  - Represents the company’s strongest negative driver.
+  - Typically located in the **negative domain**.
+  - Lower values indicate a stronger negative impact on ECR.
+
+## Trend Analysis
+
+- **Upward-sloping line:**  
+  - The corresponding strength or weakness is **intensifying** over time.
+- **Line moving toward zero:**  
+  - The impact of that strength or weakness is **diminishing**.
+- **Stable line:**  
+  - Indicates a persistent, unchanged structural driver.
+
+## Key Insight
+
+The Strengths and Weaknesses plot enables rapid identification of:
+- The **single most important strength** and **single most important weakness** of a company.
+- How these drivers **develop over time**, revealing whether the company’s financial profile is improving or deteriorating with respect to its dominant structural factors.
+
+This makes the plot particularly useful for **trend analysis**, **management assessment**, and **strategic comparison across time**.
 
 ----
 
 # Balance Sheet
+
+The **RealRate balance sheet plot** provides a high-level, time-series summary of a company’s balance sheet structure and its evolution over time.
+
+## What the Plot Shows
+
+- **Assets** are displayed as a **blue line** over time.
+- **Liabilities** are displayed as a **red line** over time.
+- **Equity** is not shown as a separate line; instead, it is represented by the **shaded area between assets and liabilities**.
+
+This visualization is based on the fundamental balance sheet identity:
+
+> **Equity = Assets − Liabilities**
+
+## Interpretation Logic
+
+- Under normal financial conditions, **assets exceed liabilities**, meaning the blue line lies above the red line.
+- The **distance between the two lines** represents the company’s equity.
+- If liabilities approach assets, the shaded equity area narrows, indicating weakening financial buffers.
+- In extreme cases where **liabilities exceed assets**, equity becomes **negative**, signaling financial distress.
+
+## Economic Meaning
+
+- Equity reflects the **accumulation of past profits** and retained earnings.
+- It is a key contributor to the company’s **market value** and long-term financial stability.
+- Persistent growth in assets relative to liabilities indicates strengthening fundamentals.
+
+## Axes Definition
+
+- **X-axis:** Observed years (time).
+- **Y-axis:** Assets and liabilities, measured in **US dollars**.
+
+## Summary
+
+The RealRate balance sheet plot allows a compact assessment of how a company’s **assets, liabilities, and equity evolve over time**. By visualizing both absolute levels and trends, it supports evaluation of financial resilience, balance sheet quality, and long-term development dynamics.
 
 ----
 
