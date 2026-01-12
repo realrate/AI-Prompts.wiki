@@ -576,3 +576,45 @@ The profit and loss plot offers a concise, visual assessment of a company’s ea
 
 # Index
 
+The **RealRate Index** visualizes how financial strength evolves over time at both the **company** and **industry** level. Financial strength is measured by the **Economic Capital Ratio (ECR)**, which is computed consistently for all companies within a given industry and for all available historical accounting years.
+
+## Key Elements of the Graphic
+
+- **Company-Specific ECR (Blue Line)**  
+  The blue line represents the evolution of the **Economic Capital Ratio of an individual company** over time. It shows how the financial health of that specific company strengthens or weakens across accounting years.
+
+- **Industry Distribution (Box-and-Whisker Plots)**  
+  For each year, the distribution of ECRs across **all companies in the industry** is shown using a box-and-whisker plot:
+  - **Whiskers**  
+    - Lower whisker: **10th percentile** (colored red)  
+    - Upper whisker: **90th percentile** (colored green)  
+    These represent the lower and upper extremes of industry financial strength.
+  - **Interquartile Range (Blue Box)**  
+    The vertical blue bar covers the **25th to 75th percentile**, representing the central range where the middle 50% of companies are located.
+  - **Industry Median (Black Line)**  
+    The black horizontal line inside the box represents the **50th percentile (median)**. Half of the companies have a higher ECR, and half have a lower ECR.
+
+- **Industry Index (Black Line Over Time)**  
+  The black median line, when viewed across years, forms the **industry index**.  
+  - An upward trend indicates improving overall financial strength of the industry.  
+  - A downward trend indicates weakening industry-wide financial health.
+
+## How to Read the Chart
+
+- Compare the **company’s blue ECR line** with the **black industry median line** to assess whether the company is positioned **above or below the market median**.
+- Observe changes over time to understand:
+  - Whether the company is converging toward or diverging from the industry.
+  - Whether the overall industry is becoming financially stronger or weaker.
+
+## Axes
+
+- **X-axis:** Accounting years  
+- **Y-axis:** Economic Capital Ratio (ECR)
+
+## Summary
+
+The RealRate Index provides a **high-level, longitudinal view** of financial strength:
+- At the **company level**, via the individual ECR trajectory.
+- At the **industry level**, via the evolving distribution and median index.
+
+By combining company-specific dynamics with industry-wide context, the index enables a clear assessment of relative positioning and structural trends in financial health over time.
