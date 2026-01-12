@@ -418,6 +418,36 @@ It supports both **analytical validation** and **investment-oriented interpretat
 
 # Feature Importance
 
+The **RealRate Feature Importance Graph** highlights the most influential industry features (economic variables) driving financial health outcomes. The final target variable is the **Economic Capital Ratio (ECR)**, shown at the bottom of the graph.
+
+### Structure and Semantics
+- The graph **shares the same structure as the causal graph**:
+  - **Nodes** represent economic variables derived from the balance sheet and profit & loss statement.
+  - **Edges** represent modeled economic relationships and point in the **direction of causality**.
+- The **tree structure** encodes the **model equations** of the RealRate economic model.
+- **Leaf nodes** correspond to base economic inputs; higher nodes represent derived relationships.
+
+### Importance Encoding
+- **Node color** indicates importance:
+  - Dark colors: highest importance
+  - Lighter colors: moderate importance
+  - Gray: low or negligible importance
+- **Node labels** display normalized importance values:
+  - The most important node is set to **100 percentage points**.
+  - All other nodes are scaled relative to the maximum effect.
+  - Importance therefore ranges from **0 to 100** and is directly comparable.
+- **Edge width** additionally encodes importance:
+  - Thicker edges indicate stronger contribution to the final variable.
+
+### Interpretation and Use
+- The graph enables **rapid identification of key causal drivers** of ECR at a glance.
+- **Complete importance paths** are visible:
+  - Sequences of dark nodes connected by prominent edges trace major drivers back to their origin.
+- The visualization combines **causality, magnitude of effect, and model structure** in a single view.
+
+### Summary
+The RealRate Feature Importance Graph is a tree-based, causal visualization that explains **which variables matter most and why**. By integrating normalized importance, directional causality, and economic model structure, it provides a clear, interpretable explanation of the drivers behind ECR—making the model’s behavior transparent and explainable.
+
 ----
 
 # Strength & Weakness Over Time
