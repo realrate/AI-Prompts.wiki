@@ -1,6 +1,6 @@
 # Causal Graph
 
-This document provides a complete and self-contained explanation of how to read, interpret, and analyze a **RealRate causal graph**. It is intended as a reference for analysts, investors, and AI-based reporting systems.
+This document provides a complete and self-contained explanation of how to read, interpret, and analyze a **RealRate causal graph**. It is intended as a reference for AI-based reporting systems.
 
 ---
 
@@ -192,6 +192,94 @@ Together, these elements allow fast, rigorous, and explainable interpretation of
 ----
 
 # Feature Distribution
+
+# RealRate Feature Distribution Plot — Interpretation Guide
+
+## 1. Purpose of the Visualization
+The RealRate Feature Distribution Plot visualizes the **five most important industry variables** driving the **Economic Capital Ratio (ECR)** and shows how their effects are distributed across all companies within the same industry. In an AI context, this corresponds to a **feature-importance visualization enriched with full distributional information**, rather than a simple point-based ranking.
+
+---
+
+## 2. Structure of the Plot
+- The graphic is a **stacked visualization of five individual histograms**, one per variable.
+- Each histogram represents the **distribution of that variable’s effect on ECR** across all companies in the industry.
+- The plots are stacked vertically, forming a **funnel-like shape**:
+  - **Top plot**: most important variable (widest distribution)
+  - **Bottom plot**: least important among the five (narrowest distribution)
+
+The funnel shape visually encodes **relative variable importance**.
+
+---
+
+## 3. Definition of Importance
+- Importance is defined by the **spread (dispersion)** of the distribution.
+- A **broader distribution** indicates that the variable creates larger deviations from the industry benchmark and therefore has a stronger impact on financial strength.
+- A **narrower distribution** indicates a more limited effect and lower importance.
+
+---
+
+## 4. Interpretation of Individual Histograms
+Each of the five plots is a histogram with the following meaning:
+
+- **X-axis**  
+  Effect on the Economic Capital Ratio, measured in **percentage points**, relative to the industry benchmark.
+
+- **Y-axis**  
+  Number of companies exhibiting a given effect size.
+
+- **Color coding**
+  - **Green bars**: positive effect on financial strength (above industry average)
+  - **Red bars**: negative effect on financial strength (below industry average)
+
+Because effects are measured **relative to the industry average ECR**, approximately:
+- 50% of companies show positive effects
+- 50% show negative effects
+
+---
+
+## 5. Distribution Shape
+- Most feature distributions are **approximately normal**, with:
+  - High concentration around the center
+  - Few companies in the extreme left and right tails
+- Deviations from normality (e.g. skewness, heavy tails, bimodality) indicate:
+  - Structural asymmetries in the industry
+  - Clusters of companies with unusually strong positive or negative effects
+
+---
+
+## 6. Smoothed Density Line
+- The **blue line** overlays each histogram.
+- It represents a **smoothed density estimate** of the same distribution.
+- Its purpose is to highlight the underlying shape of the distribution beyond binning artifacts.
+
+---
+
+## 7. Industry-Level Insight
+At the industry level, the plot answers:
+- Which five variables matter most for ECR?
+- How strongly do companies differ with respect to each variable?
+- Are effects broadly distributed or concentrated?
+- Are extreme positive or negative effects common or rare?
+
+---
+
+## 8. Company-Specific Variant
+In the **company-specific feature distribution plot**:
+- A **black vertical arrow** is added to each relevant histogram.
+- The arrow marks the **exact position of the selected company** within the industry-wide distribution.
+- This allows direct assessment of:
+  - Whether the company performs above or below average
+  - How extreme its position is relative to peers
+
+---
+
+## 9. Conceptual Classification
+The RealRate Feature Distribution Plot is a **modern AI explainability visualization** that combines:
+- Feature importance ranking
+- Full cross-sectional distributions
+- Benchmark-relative interpretation
+
+It goes beyond classical bar-based importance charts by preserving **heterogeneity, asymmetry, and tail risk** across companies.
 
 ----
 
