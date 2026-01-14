@@ -1,6 +1,8 @@
 ## Causal Graph
 
-### Purpose of the Causal Graph
+### AI Prompt:
+
+**Purpose of the Causal Graph**
 The RealRate causal graph is a core analytical instrument for explaining a company’s financial strength based on structured accounting data. It integrates balance sheet items (assets, liabilities, equity) and profit-and-loss variables (revenues, expenses, net income) into a single target metric: the Economic Capital Ratio (ECR). The primary objective is explainability—making the drivers of ECR transparent, traceable, and comparable across companies within the same industry.
 
 **Hierarchical Structure and Reading Direction**
@@ -34,6 +36,8 @@ The ECR node effect is obtained by summing all positive and negative contributio
 
 ## Feature Distribution 
 
+### AI Prompt
+
 **Purpose of the Visualization**
 The RealRate Feature Distribution Plot illustrates the five most influential industry variables driving the Economic Capital Ratio (ECR) and shows how their effects are distributed across all companies within the same industry. In AI terms, it is a feature-importance visualization enriched with full cross-sectional distributions rather than a simple point-based ranking, enabling a more nuanced assessment of impact and variability.
 
@@ -64,6 +68,13 @@ The RealRate Feature Distribution Plot is a modern AI explainability visualizati
 ---
 
 ## Regression Plot 
+
+**### Industry-Specific Prompt:**
+"You are given an industry-specific regression scatter plot comparing an economic capital ratio (x-axis) with an observed stock market value ratio (y-axis) across companies within the same sector.
+
+Explain the graph by first describing what each point represents and why the plot reflects cross-sectional industry variation rather than time series behavior. Interpret the fitted regression line as the average industry relationship and the reference (e.g., 1:1) line as the benchmark for perfect alignment between model output and observed values.
+
+Discuss the direction and strength of the relationship using the slope of the regression line and the reported correlation measure. Explain how deviations from the reference line indicate systematic under- or overestimation by the model, and how the dispersion and any confidence bands reflect uncertainty and heterogeneity across firms. Conclude by summarizing what the plot implies about model explanatory power, calibration quality, and industry-wide consistency."
 
 **Purpose of the Regression Plot**
 The RealRate regression plot evaluates how well the RealRate model explains observed stock market valuations. It compares model-implied company valuations, expressed via the Economic Capital Ratio (ECR), with actual market-based valuations. A positive and well-aligned relationship indicates that the model captures the cross-sectional structure of market prices within an industry.
