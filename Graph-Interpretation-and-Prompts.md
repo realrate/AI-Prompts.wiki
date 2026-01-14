@@ -2,6 +2,8 @@
 
 ### AI Prompt:
 
+---
+
 **Purpose of the Causal Graph**
 The RealRate causal graph is a core analytical instrument for explaining a company’s financial strength based on structured accounting data. It integrates balance sheet items (assets, liabilities, equity) and profit-and-loss variables (revenues, expenses, net income) into a single target metric: the Economic Capital Ratio (ECR). The primary objective is explainability—making the drivers of ECR transparent, traceable, and comparable across companies within the same industry.
 
@@ -37,6 +39,8 @@ The ECR node effect is obtained by summing all positive and negative contributio
 ## Feature Distribution 
 
 ### AI Prompt
+
+---
 
 **Purpose of the Visualization**
 The RealRate Feature Distribution Plot illustrates the five most influential industry variables driving the Economic Capital Ratio (ECR) and shows how their effects are distributed across all companies within the same industry. In AI terms, it is a feature-importance visualization enriched with full cross-sectional distributions rather than a simple point-based ranking, enabling a more nuanced assessment of impact and variability.
@@ -77,6 +81,8 @@ Explain the graph by first describing what each point represents and why the plo
 
 Discuss the direction and strength of the relationship using the slope of the regression line and the reported correlation measure. Explain how deviations from the reference line indicate systematic under- or overestimation by the model, and how the dispersion and any confidence bands reflect uncertainty and heterogeneity across firms. Conclude by summarizing what the plot implies about model explanatory power, calibration quality, and industry-wide consistency."
 
+---
+
 **Purpose of the Regression Plot**
 The RealRate regression plot evaluates how well the RealRate model explains observed stock market valuations. It compares model-implied company valuations, expressed via the Economic Capital Ratio (ECR), with actual market-based valuations. A positive and well-aligned relationship indicates that the model captures the cross-sectional structure of market prices within an industry.
 
@@ -111,6 +117,10 @@ If market prices are assumed to be more informative than model valuations, persi
 
 ## Feature Importance 
 
+### **AI Prompt**
+
+---
+
 **Purpose of the Feature Importance Graph**
 The RealRate Feature Importance Graph highlights the most influential industry features (economic variables) driving financial health outcomes. The final target variable is the Economic Capital Ratio (ECR), which appears at the bottom of the graph and serves as the aggregation point for all upstream effects.
 
@@ -126,6 +136,10 @@ The graph enables rapid identification of the key causal drivers of ECR at a gla
 ---
 
 ## Strength & Weakness Over Time
+
+### AI Prompt
+
+---
 
 **Purpose of the Visualization**
 The Strengths and Weaknesses plot shows how a company’s most significant positive and negative drivers of financial strength evolve over time. It is a company-specific visualization derived from the RealRate model and focuses exclusively on the dominant structural factors influencing financial health.
@@ -149,6 +163,10 @@ The Strengths and Weaknesses plot enables rapid identification of the single mos
 
 ## Balance Sheet
 
+### AI Prompt
+
+---
+
 **Purpose of the Visualization**
 The RealRate balance sheet plot provides a high-level, time-series view of a company’s balance sheet structure and its evolution over time. It condenses core balance sheet dynamics into a single visual that highlights financial stability and structural trends.
 
@@ -168,6 +186,10 @@ The x-axis shows the observed years, representing time. The y-axis shows assets 
 
 ## P&L (Income Statement)
 
+### AI Prompt
+
+---
+
 **Overview**
 The RealRate Profit and Loss plot visualizes the development of a company’s revenues and expenses over time. It provides a high-level summary of the profit and loss (income) statement and indicates whether the business generates profits or incurs losses across accounting years.
 
@@ -186,6 +208,10 @@ The plot supports assessment of whether revenues and expenses evolve favorably o
 ---
 
 ## Index
+
+### AI Prompt
+
+---
 
 **Purpose of the Visualization**
 The RealRate Index shows how financial strength evolves over time at both the company and industry level. Financial strength is measured by the Economic Capital Ratio (ECR), which is computed consistently for all companies within a given industry and for all available historical accounting years.
