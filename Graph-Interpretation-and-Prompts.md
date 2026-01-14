@@ -60,3 +60,138 @@ In the company-specific version of the feature distribution plot, a black vertic
 
 **Conceptual Classification**
 The RealRate Feature Distribution Plot is a modern AI explainability visualization that combines feature-importance ranking, full cross-sectional distributions, and benchmark-relative interpretation. It extends classical bar-based importance charts by preserving heterogeneity, asymmetry, and tail risk across companies.
+
+---
+
+## Regression Plot 
+
+**Purpose of the Regression Plot**
+The RealRate regression plot evaluates how well the RealRate model explains observed stock market valuations. It compares model-implied company valuations, expressed via the Economic Capital Ratio (ECR), with actual market-based valuations. A positive and well-aligned relationship indicates that the model captures the cross-sectional structure of market prices within an industry.
+
+**Axes Definition and Normalization Logic**
+The x-axis shows the modeled Economic Capital Ratio (ECR), defined as the ratio of the RealRate model valuation of a company to its total assets. The y-axis shows the observed stock market value ratio, defined as market capitalization (outstanding shares multiplied by share price) divided by total assets. Normalizing both quantities by total assets ensures comparability across companies of different sizes and capital structures.
+
+**Data Structure and Statistical Nature**
+Each regression plot represents a single industry and a single accounting year. Every point in the scatter plot corresponds to one company within that industry-year. The visualization is purely cross-sectional and does not represent a time series. Under a well-performing model, the point cloud is expected to be upward sloping and approximately oval-shaped, reflecting a coherent positive relationship.
+
+**Reference and Regression Lines**
+The orange 45-degree identity line represents the theoretical benchmark where modeled valuations exactly match observed market valuations. Perfect alignment of all points with this line would imply a flawless model. The blue regression line represents the empirically estimated relationship between modeled ECR and observed market value ratios. An upward slope indicates that higher model valuations are associated with higher market valuations, while a downward slope would imply that the model acts as an anti-indicator.
+
+**Correlation Measure and Robustness**
+The strength and direction of the relationship are summarized by a rank correlation coefficient displayed in the plot. Rank correlation measures the association between the ordering of companies by modeled ECR and by observed market valuation. It is robust to outliers because it assigns equal weight to each firm, ignores absolute magnitudes, and focuses solely on relative rankings.
+
+**Uncertainty and Confidence Band**
+The regression line is surrounded by a grey-blue shaded confidence band representing statistical uncertainty. The band narrows in regions with many observations and widens where fewer companies are present. This visualizes the varying precision of the regression estimate across the range of modeled valuations.
+
+**Point Encoding and Company Size**
+Each company is represented by a single node in the scatter plot. Node size reflects company size, so larger firms appear as larger points. This allows simultaneous assessment of valuation alignment and the economic relevance of individual observations.
+
+**Interpretation for Model Performance**
+At the industry level, the regression plot provides a compact assessment of model quality. Strong alignment between the point cloud, the regression line, and the identity line indicates high explanatory power and good calibration of the RealRate model relative to market prices.
+
+**Investment-Oriented Interpretation (Model-Centric View)**
+Companies located above the blue regression line have observed market valuations exceeding the model-implied valuation. If the model is assumed to be correct, these cases can be interpreted as potential overvaluation and thus possible sell signals. Companies below the regression line have lower observed market valuations than implied by the model and may be interpreted as potential undervaluation or buy signals.
+
+**Alternative Market-Centric Perspective**
+If market prices are assumed to be more informative than model valuations, persistent deviations from the identity or regression line may indicate areas where the model could converge toward market valuations over time. In this view, the plot highlights model limitations rather than mispricing.
+
+--- 
+
+## Feature Importance 
+
+**Purpose of the Feature Importance Graph**
+The RealRate Feature Importance Graph highlights the most influential industry features (economic variables) driving financial health outcomes. The final target variable is the Economic Capital Ratio (ECR), which appears at the bottom of the graph and serves as the aggregation point for all upstream effects.
+
+**Structure and Semantics**
+The graph follows the same structural logic as the causal graph. Nodes represent economic variables derived from the balance sheet and profit and loss statement, while edges represent modeled economic relationships and point in the direction of causality. The overall tree structure encodes the model equations of the RealRate economic model. Leaf nodes correspond to base economic inputs, and higher-level nodes represent derived or aggregated economic relationships.
+
+**Importance Encoding**
+Importance is encoded directly within the graph. Node color reflects importance, with dark colors indicating the highest importance, lighter colors indicating moderate importance, and gray indicating low or negligible importance. Node labels display normalized importance values: the most important node is set to 100 percentage points, and all other nodes are scaled relative to this maximum. Importance therefore ranges from 0 to 100 and is directly comparable across all variables. Edge width provides an additional encoding, where thicker edges indicate a stronger contribution to the final variable.
+
+**Interpretation and Use**
+The graph enables rapid identification of the key causal drivers of ECR at a glance. Complete importance paths are visible, as sequences of dark nodes connected by prominent edges trace the major drivers back to their original economic inputs. The visualization combines causality, magnitude of effect, and model structure in a single, compact view, supporting efficient analytical interpretation.
+
+---
+
+## Strength & Weakness Over Time
+
+**Purpose of the Visualization**
+The Strengths and Weaknesses plot shows how a company’s most significant positive and negative drivers of financial strength evolve over time. It is a company-specific visualization derived from the RealRate model and focuses exclusively on the dominant structural factors influencing financial health.
+
+**What the Plot Shows**
+The plot displays exactly two model variables: the greatest strength, shown as the upper green line, and the greatest weakness, shown as the lower red line. These variables are the features with the largest positive and negative impact on the company’s financial strength, as measured by the Economic Capital Ratio (ECR).
+
+**Axes and Measures**
+The y-axis represents the effect or impact, measured in absolute percentage points. It captures the change in ECR induced by a specific variable, where positive values indicate an increase in financial strength and negative values indicate a decrease. The x-axis represents time, with one observation per year, covering all years for which the RealRate model and ranking have been computed for the company.
+
+**Interpretation of the Lines**
+The upper green line represents the company’s strongest positive driver and is typically located in the positive domain; higher values correspond to a stronger positive contribution to ECR. The lower red line represents the company’s strongest negative driver and is typically located in the negative domain; lower values indicate a stronger negative impact on ECR.
+
+**Trend Analysis**
+An upward-sloping line indicates that the corresponding strength or weakness is intensifying over time. A line moving toward zero indicates that the impact of that strength or weakness is diminishing. A stable, flat line indicates a persistent and largely unchanged structural driver.
+
+**Key Insight and Use Cases**
+The Strengths and Weaknesses plot enables rapid identification of the single most important strength and the single most important weakness of a company, and shows how these drivers develop over time. This reveals whether the company’s financial profile is improving or deteriorating with respect to its dominant structural factors, making the plot particularly useful for trend analysis, management assessment, and strategic comparison across time.
+
+---
+
+## Balance Sheet
+
+**Purpose of the Visualization**
+The RealRate balance sheet plot provides a high-level, time-series view of a company’s balance sheet structure and its evolution over time. It condenses core balance sheet dynamics into a single visual that highlights financial stability and structural trends.
+
+**What the Plot Shows**
+Assets are displayed as a blue line over time, while liabilities are displayed as a red line. Equity is not shown as a separate line; instead, it is represented by the shaded area between assets and liabilities. This representation directly follows the fundamental balance sheet identity: equity equals assets minus liabilities.
+
+**Interpretation Logic**
+Under normal financial conditions, assets exceed liabilities, so the blue line lies above the red line. The vertical distance between the two lines corresponds to the company’s equity. As liabilities move closer to assets, the shaded equity area narrows, indicating weakening financial buffers. In extreme cases where liabilities exceed assets, equity becomes negative, signaling financial distress.
+
+**Economic Meaning**
+Equity reflects the accumulation of past profits and retained earnings and is a key contributor to a company’s market value and long-term financial stability. Persistent growth in assets relative to liabilities indicates strengthening fundamentals, while erosion of this gap points to declining balance sheet resilience.
+
+**Axes Definition**
+The x-axis shows the observed years, representing time. The y-axis shows assets and liabilities measured in US dollars.
+
+---
+
+## P&L (Income Statement)
+
+**Overview**
+The RealRate Profit and Loss plot visualizes the development of a company’s revenues and expenses over time. It provides a high-level summary of the profit and loss (income) statement and indicates whether the business generates profits or incurs losses across accounting years.
+
+**Axes Definition**
+The x-axis shows the observed accounting years. The y-axis displays revenues and expenses measured in US dollars.
+
+**Lines and Shaded Areas**
+Revenues are shown as a blue line over time, while expenses are shown as a red line. The shaded area between the two lines represents the profit or loss outcome: a green area indicates profit, where revenues exceed expenses, and a red area indicates loss, where expenses exceed revenues.
+
+**Interpretation Logic**
+The vertical distance between the revenue and expense lines corresponds to the annual profit or loss. When the blue line remains consistently above the red line, the company operates profitably. When the red line exceeds the blue line, the company incurs losses. An expanding green shaded area signals increasing profitability, whereas a shrinking green area or a growing red area indicates deteriorating earnings performance.
+
+**Analytical Insight**
+The plot supports assessment of whether revenues and expenses evolve favorably over time. A positive divergence between revenues and expenses implies improving operational performance. Sudden changes or widening gaps between the lines may indicate structural shifts, rising cost pressure, or revenue volatility.
+
+---
+
+## Index
+
+**Purpose of the Visualization**
+The RealRate Index shows how financial strength evolves over time at both the company and industry level. Financial strength is measured by the Economic Capital Ratio (ECR), which is computed consistently for all companies within a given industry and for all available historical accounting years.
+
+**Company-Specific ECR**
+The blue line represents the evolution of the Economic Capital Ratio of an individual company over time. It shows how the financial health of that specific company strengthens or weakens across accounting years.
+
+**Industry Distribution (Box-and-Whisker Plots)**
+For each year, the distribution of ECRs across all companies in the industry is displayed using a box-and-whisker plot. The lower whisker represents the 10th percentile and is colored red, while the upper whisker represents the 90th percentile and is colored green. These whiskers capture the lower and upper extremes of industry financial strength.
+
+**Interquartile Range and Median**
+The vertical blue box spans from the 25th to the 75th percentile, representing the central range where the middle 50% of companies are located. The black horizontal line inside the box marks the 50th percentile, or median, meaning that half of the companies have a higher ECR and half have a lower ECR.
+
+**Industry Index Over Time**
+When the black median line is viewed across years, it forms the industry index. An upward trend indicates improving overall financial strength of the industry, while a downward trend indicates weakening industry-wide financial health.
+
+**How to Read the Chart**
+By comparing the company’s blue ECR line with the black industry median line, it is possible to assess whether the company is positioned above or below the market median. Observing changes over time reveals whether the company is converging toward or diverging from the industry and whether the overall industry is becoming financially stronger or weaker.
+
+**Axes Definition**
+The x-axis shows accounting years, and the y-axis shows the Economic Capital Ratio (ECR).
