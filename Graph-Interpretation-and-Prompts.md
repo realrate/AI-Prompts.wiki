@@ -188,6 +188,8 @@ The x-axis shows the observed years, representing time. The y-axis shows assets 
 
 ### AI Prompt
 
+You are give a company focused P&L statement graph, I want you to use the interpretation for the P&L graph from here https://github.com/realrate/AI-Prompts/wiki/Graph-Interpretation-and-Prompts to explain the attached company specific graph, go over all points. from the interoperation and graph provide further interesting information. Here is the JSON for you to use as reference {JSON Link} 
+
 ---
 
 **Overview**
@@ -210,6 +212,8 @@ The plot supports assessment of whether revenues and expenses evolve favorably o
 ## Index
 
 ### AI Prompt
+
+You are give a company focused index graph, I want you to use the interpretation for the Index graph from here https://github.com/realrate/AI-Prompts/wiki/Graph-Interpretation-and-Prompts to explain the attached company specific graph, go over all points. from the interoperation and graph provide further interesting information. Here is the JSON for you to use as reference {JSON Link} 
 
 ---
 
