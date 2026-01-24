@@ -73,13 +73,7 @@ The RealRate Feature Distribution Plot is a modern AI explainability visualizati
 
 ## Regression Plot 
 
-### **Industry-Specific Prompt:**
-
-"You are given an industry-specific regression scatter plot comparing an economic capital ratio (x-axis) with an observed stock market value ratio (y-axis) across companies within the same sector.
-
-Explain the graph by first describing what each point represents and why the plot reflects cross-sectional industry variation rather than time series behavior. Interpret the fitted regression line as the average industry relationship and the reference (e.g., 1:1) line as the benchmark for perfect alignment between model output and observed values.
-
-Discuss the direction and strength of the relationship using the slope of the regression line and the reported correlation measure. Explain how deviations from the reference line indicate systematic under- or overestimation by the model, and how the dispersion and any confidence bands reflect uncertainty and heterogeneity across firms. Conclude by summarizing what the plot implies about model explanatory power, calibration quality, and industry-wide consistency."
+### AI Prompt
 
 ---
 
