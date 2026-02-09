@@ -182,9 +182,7 @@ The x-axis shows the observed years, representing time. The y-axis shows assets 
 
 ### AI Prompt
 
-You are give a company focused P&L statement graph, I want you to use the interpretation for the P&L graph from here https://github.com/realrate/AI-Prompts/wiki/Graph-Interpretation-and-Prompts to explain the attached company specific graph, go over all points. from the interoperation and graph provide further interesting information. Here is the JSON for you to use as reference {JSON Link} 
-
----
+You are give a company-specific P&L statement graph, I want you to explain it and provide further interesting information. 
 
 **Overview**
 The RealRate Profit and Loss plot visualizes the development of a company’s revenues and expenses over time. It provides a high-level summary of the profit and loss (income) statement and indicates whether the business generates profits or incurs losses across accounting years.
@@ -207,9 +205,7 @@ The plot supports assessment of whether revenues and expenses evolve favorably o
 
 ### AI Prompt
 
-You are give a company focused index graph, I want you to use the interpretation for the Index graph from here https://github.com/realrate/AI-Prompts/wiki/Graph-Interpretation-and-Prompts to explain the attached company specific graph, go over all points. from the interoperation and graph provide further interesting information. Here is the JSON for you to use as reference {JSON Link} 
-
----
+You are give a company-specific index graph, I want you to explain it and provide further interesting information. 
 
 **Purpose of the Visualization**
 The RealRate Index shows how financial strength evolves over time at both the company and industry level. Financial strength is measured by the Economic Capital Ratio (ECR), which is computed consistently for all companies within a given industry and for all available historical accounting years.
