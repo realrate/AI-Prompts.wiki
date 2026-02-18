@@ -227,3 +227,46 @@ By comparing the company’s blue ECR line with the black industry median line, 
 
 **Axes Definition**
 The x-axis shows accounting years, and the y-axis shows the Economic Capital Ratio (ECR).
+
+---
+
+## Decision Tree
+
+### AI Prompt 
+
+**Purpose of the Tree**  
+Briefly explain that the decision tree identifies which financial characteristics most strongly separate companies into higher or lower ECR groups, using a small number of sequential financial conditions. Clarify that the tree reveals structural drivers of capital efficiency at the industry level.
+
+**Primary Industry Driver**    
+Explain the top split of the tree as the single most important discriminator of ECR at the industry level. Describe what this variable represents economically and why it structurally matters for capital efficiency. Describe how it separates the industry into distinct ECR regimes.
+
+**Main ECR Regimes**    
+Compare the main branches of the tree as distinct financial regimes:
+
+* Describe structurally stronger vs weaker ECR profiles.
+* Clarify whether ECR differences are primarily driven by:
+    *  Balance-sheet structure
+    *  Operating performance
+* Explain how structural positioning influences achievable ECR levels.
+       
+**Key Differentiators**    
+Name the most important variables appearing high in the tree.
+Explain how they interact to amplify or constrain ECR outcomes.
+
+**High- and Low-ECR Company Profiles**      
+Describe, in business terms, the typical characteristics of:
+*   High-ECR companies
+*   Low-ECR companies
+
+**Manager’s Takeaway (Mandatory)**    
+One paragraph summarizing:
+What fundamentally separates strong and weak ECR companies in this industry
+Which drivers are structurally embedded versus managerially influenceable
+What the tree implies for benchmarking and strategic positioning
+
+**Absolute Size Effect (Mandatory Note)**    
+
+Explicitly include:
+The decision tree uses absolute balance sheet and P&L numbers, not normalized ratios.
+
+Explain that this allows identification of scale-driven and capital-intensity effects that are not visible in the causal graph, which is based on normalized input variables. Clarify whether absolute size itself appears to influence ECR.
